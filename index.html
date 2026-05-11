@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>81 год Великой Победы</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header class="header">
+        <div class="container header-container">
+            <a href="#" class="logo">81</a>
+            <nav class="nav-menu">
+                <a href="#" class="nav-link">Главная</a>
+                <a href="#" class="nav-link">События</a>
+                <a href="#" class="nav-link">Мероприятия</a>
+                <a href="#gallery" class="nav-link">Галерея</a>
+            </nav>
+            <button class="burger-menu" id="burgerBtn">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container hero-container">
+            <h1 class="hero-title">81 ГОД ВЕЛИКОЙ ПОБЕДЫ</h1>
+            <p class="hero-subtitle">Этот день мы приближали, как могли...</p>
+            <a href="#" class="btn-more">Подробнее</a>
+        </div>
+    </section>
+
+    <section class="calendar">
+        <div class="container">
+            <h2 class="section-title text-red">календарь событий</h2>
+            <div class="calendar-grid">
+                <div class="card-light">
+                    <span class="card-date">09 мая</span>
+                    <h3 class="card-title">Парад Победы</h3>
+                    <p class="card-text">Торжественное шествие войск и военной техники на площади.</p>
+                </div>
+                <div class="card-light">
+                    <span class="card-date">15 мая</span>
+                    <h3 class="card-title">Выставка оружия</h3>
+                    <p class="card-text">Интерактивная экспозиция военной техники времен Великой Отечественной войны.</p>
+                </div>
+                <div class="card-light">
+                    <span class="card-date">22 мая</span>
+                    <h3 class="card-title">Бессмертный полк</h3>
+                    <p class="card-text">Патриотическая акция-шествие с портретами ветеранов и героев войны.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="activities">
+        <div class="container">
+            <h2 class="section-title text-red">Мероприятия</h2>
+            <div class="activities-grid">
+                <div class="card-dark card-bg-12">
+                    <span class="card-num">01</span>
+                    <h3 class="card-dark-title">Патриотический концерт</h3>
+                </div>
+                <div class="card-dark card-bg-13">
+                    <span class="card-num">02</span>
+                    <h3 class="card-dark-title">Встреча с ветеранами</h3>
+                </div>
+                <div class="card-dark card-bg-14">
+                    <span class="card-num">03</span>
+                    <h3 class="card-dark-title">Акция "Свеча памяти"</h3>
+                </div>
+                <div class="card-dark card-bg-15">
+                    <span class="card-num">04</span>
+                    <h3 class="card-dark-title">Праздничный салют</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container footer-container">
+            <p class="copyright">© 2026. Все права защищены.</p>
+            <div class="socials">
+                <a href="#" class="social-link">
+                    <img src="img/vk_6422212 1.svg" alt="ВКонтакте">
+                </a>
+                <a href="#" class="social-link">
+                    <img src="img/telegram_6422206 1.svg" alt="Telegram">
+                </a>
+                <a href="#" class="social-link">
+                    <img src="img/Odnoklassniki_font_awesome.svg 1.svg" alt="Одноклассники">
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        const burgerBtn = document.getElementById('burgerBtn');
+        const navMenu = document.querySelector('.nav-menu');
+        
+        burgerBtn.addEventListener('click', () => {
+            navMenu.classList.toggle('active');
+            burgerBtn.classList.toggle('active');
+        });
+    </script>
+</body>
+</html>
